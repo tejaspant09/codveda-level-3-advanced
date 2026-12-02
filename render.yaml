@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: tejas-django-demo
+    runtime: python
+    plan: free
+    rootDir: django-auth-demo
+    buildCommand: bash build.sh
+    startCommand: gunicorn authdemo.wsgi:application --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.7
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
