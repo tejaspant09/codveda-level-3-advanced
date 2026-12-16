@@ -38,3 +38,7 @@ This repository follows the task title and objectives for a component library wi
 Prepared with AI assistance. Codveda's task sheet requires genuine effort and prohibits copied or duplicated work. Review the source, make your own changes, and be able to explain the tradeoffs before presenting it as your work. Internship dates remain 21 November–21 December 2026.
 
 The application source is under MIT. GSAP has its own standard license; font packages use the SIL Open Font License. See `THIRD-PARTY-NOTICES.md` and each package's license.
+
+## Public demos
+
+[Frontend Lab](https://tejas-frontend-lab.netlify.app/) · [Storybook](https://tejas-frontend-lab.netlify.app/library/) · [Still UI on npm](https://www.npmjs.com/package/@tejaspant/still-ui) · [Django authentication](https://tejas-django-demo.onrender.com/)

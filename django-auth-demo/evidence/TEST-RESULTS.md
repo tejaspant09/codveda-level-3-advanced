@@ -11,3 +11,9 @@ Verified on 25 November 2026 with Python 3.13.7 and Django 6.0.10:
 - Production-mode deployment check was run with a generated temporary secret and explicit example host. It reported only W021: HSTS preload is not enabled. This demo has no production domain; preload remains an intentional operator choice.
 
 This is local verification. The Django server is not deployed on the static Sites preview.
+
+## Public links checked on 16 December 2026
+
+[Frontend Lab](https://tejas-frontend-lab.netlify.app/) · [DevFinder](https://tejas-frontend-lab.netlify.app/level-2/) · [Storybook](https://tejas-frontend-lab.netlify.app/library/) · [Still UI on npm](https://www.npmjs.com/package/@tejaspant/still-ui) · [Django authentication demo](https://tejas-django-demo.onrender.com/)
+
+The homepage, registration and sign-in pages responded over HTTPS. Signed-out dashboard requests redirected to sign-in. Live account creation, sign-in with a registered account and password-reset email delivery remain unverified.

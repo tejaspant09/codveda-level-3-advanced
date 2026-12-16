@@ -25,9 +25,9 @@ py -3.13 -m venv .venv
 
 Open http://127.0.0.1:8000/. Use a demo-only password. The local database is db.sqlite3, which is ignored by Git.
 
-## Production boundary
+## Hosted demo
 
-This is a local learning demo, not a production account service. It uses SQLite and a console email backend during development. It has no email verification or login throttling. Do not publish it with DEBUG enabled or the development database. Production use requires a secret DJANGO_SECRET_KEY, a specific DJANGO_ALLOWED_HOSTS list, HTTPS, a supported production database, configured email delivery and throttling, deployment review, and Django's deployment checklist. The frontend Sites preview is static and does not run this Django server.
+[Open the Django app](https://tejas-django-demo.onrender.com/). Render runs Gunicorn with PostgreSQL, WhiteNoise and Django Axes. Local development uses SQLite. Use a demo-only password. Live email delivery remains unverified.
 
 ## Task interpretation and originality
 
@@ -40,6 +40,6 @@ Keep the React component library as the primary Level 3 Task 1 deliverable becau
 .\.venv\Scripts\python.exe manage.py test
 ~~~
 
-## Deployment preparation (in progress)
+## Deployment
 
-PostgreSQL can be configured with DATABASE_URL and static files are served by WhiteNoise. Render build command: `bash build.sh`; start command: `gunicorn authdemo.wsgi:application`. Set DJANGO_DEBUG=0, DJANGO_SECRET_KEY, DJANGO_ALLOWED_HOSTS and DATABASE_URL through the host, never in Git. A live deployment is not ready until SMTP recovery, login abuse protections and hosted verification are completed.
+The Level 3 repository includes render.yaml. Render runs bash build.sh to install dependencies, collect static assets and migrate the database. Configure DATABASE_URL and DJANGO_SECRET_KEY in Render and set DJANGO_DEBUG=0. Keep credentials outside the repository.
